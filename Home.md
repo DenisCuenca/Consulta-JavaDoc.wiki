@@ -28,7 +28,6 @@ JavaDoc están destinados a describir, principalmente, clases y métodos. Como e
 
 # División de los comentarios.
 Los comentarios escritos sobre la clase se pueden dividir en tres párrafos:
-
 - El primer párrafo: una descripción resumida, una oración que explica el papel de la clase, comenzando con <p> y terminando con ".".
 - El segundo párrafo: descripción detallada, descripción detallada del rol de la clase, puede escribir varios párrafos, todos comienzan con <p> y 
   terminan con ".". Se pueden agregar ejemplos de cómo usar la clase, y los ejemplos se incluyen con <pre> </pre>.
