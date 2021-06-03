@@ -11,7 +11,18 @@ necesidad de leer o estudiar su implementación.
 Básicamente javadoc es un programa, que toma lo comentarios que se colocan en el código con marcas especiales y construye un archivo HTML con clases, métodos y la documentación que corresponde. Este HTML tiene el formato de toda la documentación estándar de Java provista por Sun.
 
 # Formato de los comentarios JavaDoc.
-JavaDoc están destinados a describir, principalmente, clases y métodos. Como están pensados para que otro programador los lea y utilice la clase (o método) correspondiente, se decidió fijar al menos parcialmente un formato común, de forma que los comentarios escritos por un programador resultaran legibles por otro. Para ello los comentarios JavaDoc deben incluir unos indicadores especiales, que comienzan siempre por '@' y se suelen colocar al comienzo de línea. 
+JavaDoc están destinados a describir, principalmente, clases y métodos. Como están pensados para que otro programador los lea y utilice la clase (o método) correspondiente, se decidió fijar al menos parcialmente un formato común, de forma que los comentarios escritos por un programador resultaran legibles por otro. 
+
+
+# Comentarios comunes:
+Los comentarios comunes en java están divididos en los comentarios de una linea los cuales como su nombre lo indica se untilizan cuando se necesita decir algo corto, y se los ubica después de doble slash "// Comentario de una linea".
+Los comentarios largos se utilizan cuando se necesita hacer una explicación más amplia. Se los ubica entre slash y asteriscos que declaran el inicio y final del comentario de la siguiente manera: 
+/**
+* Este es un ejemplo de comentario de varias lineas
+*
+*/
+
+Los comentarios JavaDoc deben incluir unos indicadores especiales, que comienzan siempre por '@' y se suelen colocar al comienzo de línea. 
 1. @author nombreDelAutor descripción.
   Indica quién escribió el código al que se refiere el comentario. Si son varias personas se escriben los nombres separados por comas o se repite el 
   indicador, según se prefiera. Es normal incluir este indicador en el comentario de la clase y no repetirlo para cada método, a no ser que algún método 
