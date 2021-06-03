@@ -20,6 +20,8 @@ Los comentarios comunes en java están divididos en los comentarios de una linea
 Los comentarios largos se utilizan cuando se necesita hacer una explicación más amplia. Se los ubica entre slash y asteriscos que declaran el inicio y final del comentario de la siguiente manera: 
 /*... Este es un ejemplo de comentario largo...*/
 
+
+# Java tags:
 Los comentarios JavaDoc deben incluir unos indicadores especiales, que comienzan siempre por '@' y se suelen colocar al comienzo de línea. 
 1. @author nombreDelAutor descripción.
   Indica quién escribió el código al que se refiere el comentario. Si son varias personas se escriben los nombres separados por comas o se repite el 
