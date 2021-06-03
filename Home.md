@@ -16,6 +16,7 @@ JavaDoc están destinados a describir, principalmente, clases y métodos. Como e
 
 # Comentarios comunes:
 Los comentarios comunes en java están divididos en los comentarios de una linea los cuales como su nombre lo indica se untilizan cuando se necesita decir algo corto, y se los ubica después de doble slash "// Comentario de una linea".
+
 Los comentarios largos se utilizan cuando se necesita hacer una explicación más amplia. Se los ubica entre slash y asteriscos que declaran el inicio y final del comentario de la siguiente manera: 
 /*... Este es un ejemplo de comentario largo...*/
 
