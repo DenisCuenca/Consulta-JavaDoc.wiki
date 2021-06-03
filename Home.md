@@ -35,8 +35,7 @@ Los comentarios escritos sobre la clase se pueden dividir en tres párrafos:
   número de versión actual de @version
 
 bibliográfica:
-1. https://www.ecured.cu/Javadoc
-2. http://gpd.sip.ucm.es/rafa/docencia/programacion/tema1/javadoc.html
-3. https://www.aprenderaprogramar.com/index.php?option=com_content&view=article&id=646:documentar-proyectos-java-con-javadoc-comentarios-simbolos-tags- 
-    deprecated-param-etc-cu00680b&catid=68&Itemid=188
-4. https://docs.oracle.com/javase/8/docs/technotes/tools/windows/javadoc.html
+1. Javadoc. (s. f.). ECURED. Recuperado 2 de junio de 2021, de https://www.ecured.cu/Javadoc
+2. R, C. (2005). Uso de JavaDoc. Programación - RafaC. http://gpd.sip.ucm.es/rafa/docencia/programacion/tema1/javadoc.html
+3. Rodríguez, A. (s. f.). Documentar proyectos Java con Javadoc. aprenderaprogramar.com. Recuperado 2 de junio de 2021, de https://www.aprenderaprogramar.com/index.php?option=com_content&view=article&id=646:documentar-proyectos-java-con-javadoc-comentarios-simbolos-tags-
+4. ORACLE. (s. f.). Javadoc. ORACLE docs. Recuperado 1 de junio de 2021, de https://docs.oracle.com/javase/8/docs/technotes/tools/windows/javadoc.html
